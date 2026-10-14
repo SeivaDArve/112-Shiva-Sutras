@@ -8,21 +8,21 @@ __name__="ss.sh"
    # This script is suposed to be called by DRYa repo
    # From inside the file 'dryaSRC'
    # And at 'dryaSRC' there is a line of code like:
-      # alias ss="bash ${v_REPOS_CENTER}/112-Shiva-Sutras/ss.sh"
+      # alias ss="bash ${__RC_OS__}/112-Shiva-Sutras/ss.sh"
 
 # This script was intended to be called at the terminal by the alias 'ss'. 
    # If the package manager that installes this script does not set this alias, lets set this alias here (from within)
-   alias ss="${v_REPOS_CENTER}/112-Shiva-Sutras/ss.sh"
+   alias ss="$__RC_OS__/112-Shiva-Sutras/ss.sh"
 
 
 
 
 # Load DRYa lib 1
-   v_lib1=${v_REPOS_CENTER}/DRYa/all/lib/libs/drya-lib-1-colors-greets.sh
+   v_lib1=$__RC_OS__/DRYa/all/lib/libs/drya-lib-1-colors-greets.sh
    source $v_lib1 2>/dev/null || (read -s -n 1 -p "DRYa libs: $__name__: drya-lib-1 does not exist (error)" && echo )
 
 # Load DRYa lib 2
-   v_lib2=${v_REPOS_CENTER}/DRYa/all/lib/libs/drya-lib-2-tmp-n-config-files.sh
+   v_lib2=$__RC_OS__/DRYa/all/lib/libs/drya-lib-2-tmp-n-config-files.sh
    source $v_lib2 2>/dev/null || (read -s -n 1 -p "DRYa libs: $__name__: drya-lib-2 does not exist (error)" && echo )
    # for: f_create_tmp_file + $v_tmp
 
@@ -72,7 +72,7 @@ function f_test_dependencies {
 
 # Source: Original/English 112 shiva sutras 
    # Functions included: f_0; ... f_112; f_15_NN_transl; f_35_NN_transl; f_56_NN_transl; f_display_all_ss
-   source ${v_REPOS_CENTER}/112-Shiva-Sutras/all/bin/1-original-english-f_112.sh
+   source ${__RC_OS__}/112-Shiva-Sutras/all/bin/1-original-english-f_112.sh
 
 
 
@@ -693,7 +693,7 @@ function f_explanation_Osho {
    echo
    echo " -- Explanation of Shiva Sutra #${v_sutra} by Osho --"
    echo
-   less --wordwrap ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/description-${v_sutra}.txt
+   less --wordwrap ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/description-${v_sutra}.txt
 }
 
 function f_intro_1_2_3_4_5_6_7_8_9 {
@@ -4039,459 +4039,459 @@ a)
       case $2 in 
          0) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          1) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          2) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          3) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          4) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          5) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          6) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          7) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          8) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          9) 
             v_zeros=00
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          10) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          11) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          12) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          13) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          14) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          15) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          16) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          17) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          18) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          19) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          20) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          21) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          22) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          23) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          24) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          25) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          26) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          27) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          28) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          29) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          30) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          31) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          32) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          33) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          34) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          35) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          36) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          37) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          38) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          39) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          40) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          41) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          42) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          43) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          44) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          45) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          46) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          47) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          48) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          49) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          50) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          51) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          52) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          53) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          54) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          55) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          56) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          57) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          58) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          59) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          60) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          61) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          62) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          63) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          64) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          65) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          66) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          67) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          68) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          69) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          70) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          71) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          72) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          73) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          74) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          75) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          76) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          77) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          78) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          79) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          80) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          81) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          82) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          83) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          84) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          85) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          86) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          86) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          87) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          88) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          89) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          90) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          91) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          92) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          93) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          94) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          95) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          96) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          97) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          98) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          99) 
             v_zeros=0
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          100) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          101) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          102) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          103) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          104) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          105) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          106) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          107) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          108) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          109) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          110) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          111) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          112) 
             unset v_zeros
-            less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
+            less ${__RC_OS__}/112-Shiva-Sutras/all/descriptions-by-Osho/sutras/description-${v_zeros}${2}.txt
          ;;
          *) 
             echo "ss: --osho <number>"
@@ -4705,7 +4705,7 @@ a)
    pic | P)
       
       # variable to use below
-         v_pictures="${v_REPOS_CENTER}/112-Shiva-Sutras/all/ss-pics"
+         v_pictures="${__RC_OS__}/112-Shiva-Sutras/all/ss-pics"
 
       case $2 in 
             # Shows the imgs that ilustrates and reminds how the sutra are made
@@ -5254,7 +5254,7 @@ a)
       echo "You can even add places to the sugestions by the help of app: Qbit (QR-walking-stick) or even with GPS coordinates acess"
    ;;
    -l | links)
-      less ${v_REPOS_CENTER}/112-Shiva-Sutras/all/internal-docs/links-compilation.txt
+      less ${__RC_OS__}/112-Shiva-Sutras/all/internal-docs/links-compilation.txt
    ;;
    p | -p | --practice | practice)
       case $2 in
@@ -5272,7 +5272,7 @@ a)
             while true
             do
                date
-               v_snd_6=${v_REPOS_CENTER}/112-Shiva-Sutras/all/sounds/dog-breathing-4-fx-308612.mp3
+               v_snd_6=${__RC_OS__}/112-Shiva-Sutras/all/sounds/dog-breathing-4-fx-308612.mp3
 
                # Usar 1 destas opcoes (Som ou Vibracao):
                   mpv --really-quiet $v_snd_6 & disown
