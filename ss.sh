@@ -18,11 +18,11 @@ __name__="ss.sh"
 
 
 # Load DRYa lib 1
-   v_lib1=$__RC_OS__/DRYa/all/lib/libs/drya-lib-1-colors-greets.sh
+   v_lib1=$__RC_OS__/DRYa/all/lib/libraries/drya-lib-1-colors-greets.sh
    source $v_lib1 2>/dev/null || (read -s -n 1 -p "DRYa libs: $__name__: drya-lib-1 does not exist (error)" && echo )
 
 # Load DRYa lib 2
-   v_lib2=$__RC_OS__/DRYa/all/lib/libs/drya-lib-2-tmp-n-config-files.sh
+   v_lib2=$__RC_OS__/DRYa/all/lib/libraries/drya-lib-2-tmp-n-config-files.sh
    source $v_lib2 2>/dev/null || (read -s -n 1 -p "DRYa libs: $__name__: drya-lib-2 does not exist (error)" && echo )
    # for: f_create_tmp_file + $v_tmp
 
